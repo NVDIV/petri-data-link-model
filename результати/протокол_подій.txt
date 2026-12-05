@@ -1,0 +1,401 @@
+t =      0.000  запуск  Arrive     маркірування: AB1free=1 AB2free=1 FreeB=25 BC1free=1 BC2free=1 ResOff=1
+t =     12.309  вихід   Arrive     маркірування: Gen=1 Inp=1 AB1free=1 AB2free=1 FreeB=25 BC1free=1 BC2free=1 ResOff=1
+t =     12.309  запуск  Arrive     маркірування: Inp=1 AB1free=1 AB2free=1 FreeB=25 BC1free=1 BC2free=1 ResOff=1
+t =     12.309  запуск  ToA        маркірування: AB1free=1 AB2free=1 FreeB=25 BC1free=1 BC2free=1 ResOff=1
+t =     12.309  вихід   ToA        маркірування: QA=1 AB1free=1 AB2free=1 FreeB=25 BC1free=1 BC2free=1 ResOff=1
+t =     12.309  запуск  Send1      маркірування: AB2free=1 FreeB=25 BC1free=1 BC2free=1 ResOff=1
+t =     19.386  вихід   Arrive     маркірування: Gen=1 Inp=1 AB2free=1 FreeB=25 BC1free=1 BC2free=1 ResOff=1
+t =     19.386  запуск  Arrive     маркірування: Inp=1 AB2free=1 FreeB=25 BC1free=1 BC2free=1 ResOff=1
+t =     19.386  запуск  ToA        маркірування: AB2free=1 FreeB=25 BC1free=1 BC2free=1 ResOff=1
+t =     19.386  вихід   ToA        маркірування: QA=1 AB2free=1 FreeB=25 BC1free=1 BC2free=1 ResOff=1
+t =     19.386  запуск  Send2      маркірування: FreeB=25 BC1free=1 BC2free=1 ResOff=1
+t =     32.309  вихід   Send1      маркірування: AB1free=1 ArrB1=1 FreeB=25 BC1free=1 BC2free=1 ResOff=1
+t =     32.309  запуск  ToB1       маркірування: AB1free=1 FreeB=24 BC1free=1 BC2free=1 ResOff=1
+t =     32.309  вихід   ToB1       маркірування: AB1free=1 FreeB=24 LenB=1 B1=1 BC1free=1 BC2free=1 ResOff=1
+t =     32.309  запуск  Go1n       маркірування: AB1free=1 FreeB=24 BC2free=1
+t =     32.309  вихід   Go1n       маркірування: AB1free=1 FreeB=25 BC2free=1 BC1norm=1 ResOff=1
+t =     32.309  запуск  Tx1n       маркірування: AB1free=1 FreeB=25 BC2free=1 ResOff=1
+t =     34.063  вихід   Arrive     маркірування: Gen=1 Inp=1 AB1free=1 FreeB=25 BC2free=1 ResOff=1
+t =     34.063  запуск  ToA        маркірування: Gen=1 AB1free=1 FreeB=25 BC2free=1 ResOff=1
+t =     34.063  вихід   ToA        маркірування: Gen=1 QA=1 AB1free=1 FreeB=25 BC2free=1 ResOff=1
+t =     34.063  запуск  Send1      маркірування: Gen=1 FreeB=25 BC2free=1 ResOff=1
+t =     34.063  запуск  Arrive     маркірування: FreeB=25 BC2free=1 ResOff=1
+t =     34.447  вихід   Send2      маркірування: AB2free=1 ArrB2=1 FreeB=25 BC2free=1 ResOff=1
+t =     34.447  запуск  ToB2       маркірування: AB2free=1 FreeB=24 BC2free=1 ResOff=1
+t =     34.447  вихід   ToB2       маркірування: AB2free=1 FreeB=24 LenB=1 B2=1 BC2free=1 ResOff=1
+t =     34.447  запуск  Go2n       маркірування: AB2free=1 FreeB=24
+t =     34.447  вихід   Go2n       маркірування: AB2free=1 FreeB=25 BC2norm=1 ResOff=1
+t =     34.447  запуск  Tx2n       маркірування: AB2free=1 FreeB=25 ResOff=1
+t =     48.535  вихід   Arrive     маркірування: Gen=1 Inp=1 AB2free=1 FreeB=25 ResOff=1
+t =     48.535  запуск  ToA        маркірування: Gen=1 AB2free=1 FreeB=25 ResOff=1
+t =     48.535  вихід   ToA        маркірування: Gen=1 QA=1 AB2free=1 FreeB=25 ResOff=1
+t =     48.535  запуск  Arrive     маркірування: QA=1 AB2free=1 FreeB=25 ResOff=1
+t =     48.535  запуск  Send2      маркірування: FreeB=25 ResOff=1
+t =     54.063  вихід   Send1      маркірування: AB1free=1 ArrB1=1 FreeB=25 ResOff=1
+t =     54.063  запуск  ToB1       маркірування: AB1free=1 FreeB=24 ResOff=1
+t =     54.063  вихід   ToB1       маркірування: AB1free=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =     57.011  вихід   Arrive     маркірування: Gen=1 Inp=1 AB1free=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =     57.011  запуск  ToA        маркірування: Gen=1 AB1free=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =     57.011  вихід   ToA        маркірування: Gen=1 QA=1 AB1free=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =     57.011  запуск  Send1      маркірування: Gen=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =     57.011  запуск  Arrive     маркірування: FreeB=24 LenB=1 B1=1 ResOff=1
+t =     59.447  вихід   Tx2n       маркірування: FreeB=24 LenB=1 B1=1 BC2free=1 ResOff=1
+t =     60.091  вихід   Tx1n       маркірування: FreeB=24 LenB=1 B1=1 BC1free=1 BC2free=1 ResOff=1
+t =     60.091  запуск  Go1n       маркірування: FreeB=24 BC2free=1
+t =     60.091  вихід   Go1n       маркірування: FreeB=25 BC2free=1 BC1norm=1 ResOff=1
+t =     60.091  запуск  Tx1n       маркірування: FreeB=25 BC2free=1 ResOff=1
+t =     63.170  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=25 BC2free=1 ResOff=1
+t =     63.170  запуск  ToA        маркірування: Gen=1 FreeB=25 BC2free=1 ResOff=1
+t =     63.170  вихід   ToA        маркірування: Gen=1 QA=1 FreeB=25 BC2free=1 ResOff=1
+t =     63.170  запуск  Arrive     маркірування: QA=1 FreeB=25 BC2free=1 ResOff=1
+t =     66.476  вихід   Send2      маркірування: QA=1 AB2free=1 ArrB2=1 FreeB=25 BC2free=1 ResOff=1
+t =     66.476  запуск  ToB2       маркірування: QA=1 AB2free=1 FreeB=24 BC2free=1 ResOff=1
+t =     66.476  вихід   ToB2       маркірування: QA=1 AB2free=1 FreeB=24 LenB=1 B2=1 BC2free=1 ResOff=1
+t =     66.476  запуск  Send2      маркірування: FreeB=24 LenB=1 B2=1 BC2free=1 ResOff=1
+t =     66.476  запуск  Go2n       маркірування: FreeB=24
+t =     66.476  вихід   Go2n       маркірування: FreeB=25 BC2norm=1 ResOff=1
+t =     66.476  запуск  Tx2n       маркірування: FreeB=25 ResOff=1
+t =     69.738  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=25 ResOff=1
+t =     69.738  запуск  ToA        маркірування: Gen=1 FreeB=25 ResOff=1
+t =     69.738  вихід   ToA        маркірування: Gen=1 QA=1 FreeB=25 ResOff=1
+t =     69.738  запуск  Arrive     маркірування: QA=1 FreeB=25 ResOff=1
+t =     77.011  вихід   Send1      маркірування: QA=1 AB1free=1 ArrB1=1 FreeB=25 ResOff=1
+t =     77.011  запуск  Send1      маркірування: ArrB1=1 FreeB=25 ResOff=1
+t =     77.011  запуск  ToB1       маркірування: FreeB=24 ResOff=1
+t =     77.011  вихід   ToB1       маркірування: FreeB=24 LenB=1 B1=1 ResOff=1
+t =     82.790  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =     82.790  запуск  ToA        маркірування: Gen=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =     82.790  вихід   ToA        маркірування: Gen=1 QA=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =     82.790  запуск  Arrive     маркірування: QA=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =     82.874  вихід   Send2      маркірування: QA=1 AB2free=1 ArrB2=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =     82.874  запуск  ToB2       маркірування: QA=1 AB2free=1 FreeB=23 LenB=1 B1=1 ResOff=1
+t =     82.874  вихід   ToB2       маркірування: QA=1 AB2free=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =     82.874  запуск  Send2      маркірування: FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =     86.714  вихід   Tx1n       маркірування: FreeB=23 LenB=2 B1=1 B2=1 BC1free=1 ResOff=1
+t =     86.714  запуск  Go1n       маркірування: FreeB=23 LenB=1 B2=1
+t =     86.714  вихід   Go1n       маркірування: FreeB=24 LenB=1 B2=1 BC1norm=1 ResOff=1
+t =     86.714  запуск  Tx1n       маркірування: FreeB=24 LenB=1 B2=1 ResOff=1
+t =     91.476  вихід   Tx2n       маркірування: FreeB=24 LenB=1 B2=1 BC2free=1 ResOff=1
+t =     91.476  запуск  Go2n       маркірування: FreeB=24
+t =     91.476  вихід   Go2n       маркірування: FreeB=25 BC2norm=1 ResOff=1
+t =     91.476  запуск  Tx2n       маркірування: FreeB=25 ResOff=1
+t =     95.230  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=25 ResOff=1
+t =     95.230  запуск  ToA        маркірування: Gen=1 FreeB=25 ResOff=1
+t =     95.230  вихід   ToA        маркірування: Gen=1 QA=1 FreeB=25 ResOff=1
+t =     95.230  запуск  Arrive     маркірування: QA=1 FreeB=25 ResOff=1
+t =     97.011  вихід   Send1      маркірування: QA=1 AB1free=1 ArrB1=1 FreeB=25 ResOff=1
+t =     97.011  запуск  Send1      маркірування: ArrB1=1 FreeB=25 ResOff=1
+t =     97.011  запуск  ToB1       маркірування: FreeB=24 ResOff=1
+t =     97.011  вихід   ToB1       маркірування: FreeB=24 LenB=1 B1=1 ResOff=1
+t =     99.294  вихід   Send2      маркірування: AB2free=1 ArrB2=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =     99.294  запуск  ToB2       маркірування: AB2free=1 FreeB=23 LenB=1 B1=1 ResOff=1
+t =     99.294  вихід   ToB2       маркірування: AB2free=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    106.001  вихід   Arrive     маркірування: Gen=1 Inp=1 AB2free=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    106.001  запуск  ToA        маркірування: Gen=1 AB2free=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    106.001  вихід   ToA        маркірування: Gen=1 QA=1 AB2free=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    106.001  запуск  Arrive     маркірування: QA=1 AB2free=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    106.001  запуск  Send2      маркірування: FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    111.108  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    111.108  запуск  Arrive     маркірування: Inp=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    111.108  запуск  ToA        маркірування: FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    111.108  вихід   ToA        маркірування: QA=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    111.605  вихід   Tx1n       маркірування: QA=1 FreeB=23 LenB=2 B1=1 B2=1 BC1free=1 ResOff=1
+t =    111.605  запуск  Go1n       маркірування: QA=1 FreeB=23 LenB=1 B2=1
+t =    111.605  вихід   Go1n       маркірування: QA=1 FreeB=24 LenB=1 B2=1 BC1norm=1 ResOff=1
+t =    111.605  запуск  Tx1n       маркірування: QA=1 FreeB=24 LenB=1 B2=1 ResOff=1
+t =    116.476  вихід   Tx2n       маркірування: QA=1 FreeB=24 LenB=1 B2=1 BC2free=1 ResOff=1
+t =    116.476  запуск  Go2n       маркірування: QA=1 FreeB=24
+t =    116.476  вихід   Go2n       маркірування: QA=1 FreeB=25 BC2norm=1 ResOff=1
+t =    116.476  запуск  Tx2n       маркірування: QA=1 FreeB=25 ResOff=1
+t =    117.011  вихід   Send1      маркірування: QA=1 AB1free=1 ArrB1=1 FreeB=25 ResOff=1
+t =    117.011  запуск  Send1      маркірування: ArrB1=1 FreeB=25 ResOff=1
+t =    117.011  запуск  ToB1       маркірування: FreeB=24 ResOff=1
+t =    117.011  вихід   ToB1       маркірування: FreeB=24 LenB=1 B1=1 ResOff=1
+t =    121.512  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =    121.512  запуск  Arrive     маркірування: Inp=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =    121.512  запуск  ToA        маркірування: FreeB=24 LenB=1 B1=1 ResOff=1
+t =    121.512  вихід   ToA        маркірування: QA=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =    122.611  вихід   Send2      маркірування: QA=1 AB2free=1 ArrB2=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =    122.611  запуск  ToB2       маркірування: QA=1 AB2free=1 FreeB=23 LenB=1 B1=1 ResOff=1
+t =    122.611  вихід   ToB2       маркірування: QA=1 AB2free=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    122.611  запуск  Send2      маркірування: FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    128.688  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    128.688  запуск  Arrive     маркірування: Inp=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    128.688  запуск  ToA        маркірування: FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    128.688  вихід   ToA        маркірування: QA=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    137.011  вихід   Send1      маркірування: QA=1 AB1free=1 ArrB1=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    137.011  запуск  Send1      маркірування: ArrB1=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    137.011  запуск  ToB1       маркірування: FreeB=22 LenB=2 B1=1 B2=1 ResOff=1
+t =    137.011  вихід   ToB1       маркірування: FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    139.448  вихід   Tx1n       маркірування: FreeB=22 LenB=3 B1=2 B2=1 BC1free=1 ResOff=1
+t =    139.448  запуск  Go1n       маркірування: FreeB=22 LenB=2 B1=1 B2=1
+t =    139.448  вихід   Go1n       маркірування: FreeB=23 LenB=2 B1=1 B2=1 BC1norm=1 ResOff=1
+t =    139.448  запуск  Tx1n       маркірування: FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    141.476  вихід   Tx2n       маркірування: FreeB=23 LenB=2 B1=1 B2=1 BC2free=1 ResOff=1
+t =    141.476  запуск  Go2n       маркірування: FreeB=23 LenB=1 B1=1
+t =    141.476  вихід   Go2n       маркірування: FreeB=24 LenB=1 B1=1 BC2norm=1 ResOff=1
+t =    141.476  запуск  Tx2n       маркірування: FreeB=24 LenB=1 B1=1 ResOff=1
+t =    141.931  вихід   Send2      маркірування: AB2free=1 ArrB2=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =    141.931  запуск  ToB2       маркірування: AB2free=1 FreeB=23 LenB=1 B1=1 ResOff=1
+t =    141.931  вихід   ToB2       маркірування: AB2free=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    142.587  вихід   Arrive     маркірування: Gen=1 Inp=1 AB2free=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    142.587  запуск  ToA        маркірування: Gen=1 AB2free=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    142.587  вихід   ToA        маркірування: Gen=1 QA=1 AB2free=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    142.587  запуск  Arrive     маркірування: QA=1 AB2free=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    142.587  запуск  Send2      маркірування: FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    154.112  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    154.112  запуск  Arrive     маркірування: Inp=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    154.112  запуск  ToA        маркірування: FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    154.112  вихід   ToA        маркірування: QA=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    157.011  вихід   Send1      маркірування: QA=1 AB1free=1 ArrB1=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    157.011  запуск  Send1      маркірування: ArrB1=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    157.011  запуск  ToB1       маркірування: FreeB=22 LenB=2 B1=1 B2=1 ResOff=1
+t =    157.011  вихід   ToB1       маркірування: FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    162.858  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    162.858  запуск  Arrive     маркірування: Inp=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    162.858  запуск  ToA        маркірування: FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    162.858  вихід   ToA        маркірування: QA=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    165.002  вихід   Tx1n       маркірування: QA=1 FreeB=22 LenB=3 B1=2 B2=1 BC1free=1 ResOff=1
+t =    165.002  запуск  Go1n       маркірування: QA=1 FreeB=22 LenB=2 B1=1 B2=1
+t =    165.002  вихід   Go1n       маркірування: QA=1 FreeB=23 LenB=2 B1=1 B2=1 BC1norm=1 ResOff=1
+t =    165.002  запуск  Tx1n       маркірування: QA=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    166.476  вихід   Tx2n       маркірування: QA=1 FreeB=23 LenB=2 B1=1 B2=1 BC2free=1 ResOff=1
+t =    166.476  запуск  Go2n       маркірування: QA=1 FreeB=23 LenB=1 B1=1
+t =    166.476  вихід   Go2n       маркірування: QA=1 FreeB=24 LenB=1 B1=1 BC2norm=1 ResOff=1
+t =    166.476  запуск  Tx2n       маркірування: QA=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =    167.430  вихід   Send2      маркірування: QA=1 AB2free=1 ArrB2=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =    167.430  запуск  ToB2       маркірування: QA=1 AB2free=1 FreeB=23 LenB=1 B1=1 ResOff=1
+t =    167.430  вихід   ToB2       маркірування: QA=1 AB2free=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    167.430  запуск  Send2      маркірування: FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    172.290  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    172.290  запуск  ToA        маркірування: Gen=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    172.290  вихід   ToA        маркірування: Gen=1 QA=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    172.290  запуск  Arrive     маркірування: QA=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    177.011  вихід   Send1      маркірування: QA=1 AB1free=1 ArrB1=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    177.011  запуск  ToB1       маркірування: QA=1 AB1free=1 FreeB=22 LenB=2 B1=1 B2=1 ResOff=1
+t =    177.011  вихід   ToB1       маркірування: QA=1 AB1free=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    177.011  запуск  Send1      маркірування: FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    186.386  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    186.386  запуск  Arrive     маркірування: Inp=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    186.386  запуск  ToA        маркірування: FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    186.386  вихід   ToA        маркірування: QA=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    190.027  вихід   Tx1n       маркірування: QA=1 FreeB=22 LenB=3 B1=2 B2=1 BC1free=1 ResOff=1
+t =    190.027  запуск  Go1n       маркірування: QA=1 FreeB=22 LenB=2 B1=1 B2=1
+t =    190.027  вихід   Go1n       маркірування: QA=1 FreeB=23 LenB=2 B1=1 B2=1 BC1norm=1 ResOff=1
+t =    190.027  запуск  Tx1n       маркірування: QA=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    191.476  вихід   Tx2n       маркірування: QA=1 FreeB=23 LenB=2 B1=1 B2=1 BC2free=1 ResOff=1
+t =    191.476  запуск  Go2n       маркірування: QA=1 FreeB=23 LenB=1 B1=1
+t =    191.476  вихід   Go2n       маркірування: QA=1 FreeB=24 LenB=1 B1=1 BC2norm=1 ResOff=1
+t =    191.476  запуск  Tx2n       маркірування: QA=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =    192.420  вихід   Send2      маркірування: QA=1 AB2free=1 ArrB2=1 FreeB=24 LenB=1 B1=1 ResOff=1
+t =    192.420  запуск  ToB2       маркірування: QA=1 AB2free=1 FreeB=23 LenB=1 B1=1 ResOff=1
+t =    192.420  вихід   ToB2       маркірування: QA=1 AB2free=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    192.420  запуск  Send2      маркірування: FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    195.674  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    195.674  запуск  ToA        маркірування: Gen=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    195.674  вихід   ToA        маркірування: Gen=1 QA=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    195.674  запуск  Arrive     маркірування: QA=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    197.011  вихід   Send1      маркірування: QA=1 AB1free=1 ArrB1=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    197.011  запуск  Send1      маркірування: ArrB1=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    197.011  запуск  ToB1       маркірування: FreeB=22 LenB=2 B1=1 B2=1 ResOff=1
+t =    197.011  вихід   ToB1       маркірування: FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    202.769  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    202.769  запуск  ToA        маркірування: Gen=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    202.769  вихід   ToA        маркірування: Gen=1 QA=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    202.769  запуск  Arrive     маркірування: QA=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    213.323  вихід   Arrive     маркірування: Gen=1 Inp=1 QA=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    213.323  запуск  ToA        маркірування: Gen=1 QA=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    213.323  вихід   ToA        маркірування: Gen=1 QA=2 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    213.323  запуск  Arrive     маркірування: QA=2 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    213.875  вихід   Tx1n       маркірування: QA=2 FreeB=22 LenB=3 B1=2 B2=1 BC1free=1 ResOff=1
+t =    213.875  запуск  Go1n       маркірування: QA=2 FreeB=22 LenB=2 B1=1 B2=1
+t =    213.875  вихід   Go1n       маркірування: QA=2 FreeB=23 LenB=2 B1=1 B2=1 BC1norm=1 ResOff=1
+t =    213.875  запуск  Tx1n       маркірування: QA=2 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    214.593  вихід   Send2      маркірування: QA=2 AB2free=1 ArrB2=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    214.593  запуск  ToB2       маркірування: QA=2 AB2free=1 FreeB=22 LenB=2 B1=1 B2=1 ResOff=1
+t =    214.593  вихід   ToB2       маркірування: QA=2 AB2free=1 FreeB=22 LenB=3 B1=1 B2=2 ResOff=1
+t =    214.593  запуск  Send2      маркірування: QA=1 FreeB=22 LenB=3 B1=1 B2=2 ResOff=1
+t =    216.476  вихід   Tx2n       маркірування: QA=1 FreeB=22 LenB=3 B1=1 B2=2 BC2free=1 ResOff=1
+t =    216.476  запуск  Go2n       маркірування: QA=1 FreeB=22 LenB=2 B1=1 B2=1
+t =    216.476  вихід   Go2n       маркірування: QA=1 FreeB=23 LenB=2 B1=1 B2=1 BC2norm=1 ResOff=1
+t =    216.476  запуск  Tx2n       маркірування: QA=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    217.011  вихід   Send1      маркірування: QA=1 AB1free=1 ArrB1=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    217.011  запуск  Send1      маркірування: ArrB1=1 FreeB=23 LenB=2 B1=1 B2=1 ResOff=1
+t =    217.011  запуск  ToB1       маркірування: FreeB=22 LenB=2 B1=1 B2=1 ResOff=1
+t =    217.011  вихід   ToB1       маркірування: FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    226.215  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    226.215  запуск  ToA        маркірування: Gen=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    226.215  вихід   ToA        маркірування: Gen=1 QA=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    226.215  запуск  Arrive     маркірування: QA=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    231.639  вихід   Send2      маркірування: QA=1 AB2free=1 ArrB2=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    231.639  запуск  ToB2       маркірування: QA=1 AB2free=1 FreeB=21 LenB=3 B1=2 B2=1 ResOff=1
+t =    231.639  вихід   ToB2       маркірування: QA=1 AB2free=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    231.639  запуск  Send2      маркірування: FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    233.466  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    233.466  запуск  ToA        маркірування: Gen=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    233.466  вихід   ToA        маркірування: Gen=1 QA=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    233.466  запуск  Arrive     маркірування: QA=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    237.011  вихід   Send1      маркірування: QA=1 AB1free=1 ArrB1=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    237.011  запуск  Send1      маркірування: ArrB1=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    237.011  запуск  ToB1       маркірування: FreeB=20 LenB=4 B1=2 B2=2 ResOff=1
+t =    237.011  вихід   ToB1       маркірування: FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    240.069  вихід   Tx1n       маркірування: FreeB=20 LenB=5 B1=3 B2=2 BC1free=1 ResOff=1
+t =    240.069  запуск  Go1n       маркірування: FreeB=20 LenB=4 B1=2 B2=2
+t =    240.069  вихід   Go1n       маркірування: FreeB=21 LenB=4 B1=2 B2=2 BC1norm=1 ResOff=1
+t =    240.069  запуск  Tx1n       маркірування: FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    241.476  вихід   Tx2n       маркірування: FreeB=21 LenB=4 B1=2 B2=2 BC2free=1 ResOff=1
+t =    241.476  запуск  Go2n       маркірування: FreeB=21 LenB=3 B1=2 B2=1
+t =    241.476  вихід   Go2n       маркірування: FreeB=22 LenB=3 B1=2 B2=1 BC2norm=1 ResOff=1
+t =    241.476  запуск  Tx2n       маркірування: FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    246.829  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    246.829  запуск  Arrive     маркірування: Inp=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    246.829  запуск  ToA        маркірування: FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    246.829  вихід   ToA        маркірування: QA=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    256.470  вихід   Send2      маркірування: QA=1 AB2free=1 ArrB2=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    256.470  запуск  ToB2       маркірування: QA=1 AB2free=1 FreeB=21 LenB=3 B1=2 B2=1 ResOff=1
+t =    256.470  вихід   ToB2       маркірування: QA=1 AB2free=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    256.470  запуск  Send2      маркірування: FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    257.011  вихід   Send1      маркірування: AB1free=1 ArrB1=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    257.011  запуск  ToB1       маркірування: AB1free=1 FreeB=20 LenB=4 B1=2 B2=2 ResOff=1
+t =    257.011  вихід   ToB1       маркірування: AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    258.141  вихід   Arrive     маркірування: Gen=1 Inp=1 AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    258.141  запуск  ToA        маркірування: Gen=1 AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    258.141  вихід   ToA        маркірування: Gen=1 QA=1 AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    258.141  запуск  Send1      маркірування: Gen=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    258.141  запуск  Arrive     маркірування: FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    265.894  вихід   Tx1n       маркірування: FreeB=20 LenB=5 B1=3 B2=2 BC1free=1 ResOff=1
+t =    265.894  запуск  Go1n       маркірування: FreeB=20 LenB=4 B1=2 B2=2
+t =    265.894  вихід   Go1n       маркірування: FreeB=21 LenB=4 B1=2 B2=2 BC1norm=1 ResOff=1
+t =    265.894  запуск  Tx1n       маркірування: FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    266.476  вихід   Tx2n       маркірування: FreeB=21 LenB=4 B1=2 B2=2 BC2free=1 ResOff=1
+t =    266.476  запуск  Go2n       маркірування: FreeB=21 LenB=3 B1=2 B2=1
+t =    266.476  вихід   Go2n       маркірування: FreeB=22 LenB=3 B1=2 B2=1 BC2norm=1 ResOff=1
+t =    266.476  запуск  Tx2n       маркірування: FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    270.211  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    270.211  запуск  ToA        маркірування: Gen=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    270.211  вихід   ToA        маркірування: Gen=1 QA=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    270.211  запуск  Arrive     маркірування: QA=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    273.550  вихід   Send2      маркірування: QA=1 AB2free=1 ArrB2=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    273.550  запуск  ToB2       маркірування: QA=1 AB2free=1 FreeB=21 LenB=3 B1=2 B2=1 ResOff=1
+t =    273.550  вихід   ToB2       маркірування: QA=1 AB2free=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    273.550  запуск  Send2      маркірування: FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    278.141  вихід   Send1      маркірування: AB1free=1 ArrB1=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    278.141  запуск  ToB1       маркірування: AB1free=1 FreeB=20 LenB=4 B1=2 B2=2 ResOff=1
+t =    278.141  вихід   ToB1       маркірування: AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    285.082  вихід   Arrive     маркірування: Gen=1 Inp=1 AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    285.082  запуск  ToA        маркірування: Gen=1 AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    285.082  вихід   ToA        маркірування: Gen=1 QA=1 AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    285.082  запуск  Send1      маркірування: Gen=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    285.082  запуск  Arrive     маркірування: FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    290.083  вихід   Send2      маркірування: AB2free=1 ArrB2=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    290.083  запуск  ToB2       маркірування: AB2free=1 FreeB=19 LenB=5 B1=3 B2=2 ResOff=1
+t =    290.083  вихід   ToB2       маркірування: AB2free=1 FreeB=19 LenB=6 B1=3 B2=3 ResOff=1
+t =    291.476  вихід   Tx2n       маркірування: AB2free=1 FreeB=19 LenB=6 B1=3 B2=3 BC2free=1 ResOff=1
+t =    291.476  запуск  Go2n       маркірування: AB2free=1 FreeB=19 LenB=5 B1=3 B2=2
+t =    291.476  вихід   Go2n       маркірування: AB2free=1 FreeB=20 LenB=5 B1=3 B2=2 BC2norm=1 ResOff=1
+t =    291.476  запуск  Tx2n       маркірування: AB2free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    292.235  вихід   Tx1n       маркірування: AB2free=1 FreeB=20 LenB=5 B1=3 B2=2 BC1free=1 ResOff=1
+t =    292.235  запуск  Go1n       маркірування: AB2free=1 FreeB=20 LenB=4 B1=2 B2=2
+t =    292.235  вихід   Go1n       маркірування: AB2free=1 FreeB=21 LenB=4 B1=2 B2=2 BC1norm=1 ResOff=1
+t =    292.235  запуск  Tx1n       маркірування: AB2free=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    298.322  вихід   Arrive     маркірування: Gen=1 Inp=1 AB2free=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    298.322  запуск  ToA        маркірування: Gen=1 AB2free=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    298.322  вихід   ToA        маркірування: Gen=1 QA=1 AB2free=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    298.322  запуск  Arrive     маркірування: QA=1 AB2free=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    298.322  запуск  Send2      маркірування: FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    304.319  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    304.319  запуск  Arrive     маркірування: Inp=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    304.319  запуск  ToA        маркірування: FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    304.319  вихід   ToA        маркірування: QA=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    305.082  вихід   Send1      маркірування: QA=1 AB1free=1 ArrB1=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    305.082  запуск  Send1      маркірування: ArrB1=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    305.082  запуск  ToB1       маркірування: FreeB=20 LenB=4 B1=2 B2=2 ResOff=1
+t =    305.082  вихід   ToB1       маркірування: FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    314.977  вихід   Tx1n       маркірування: FreeB=20 LenB=5 B1=3 B2=2 BC1free=1 ResOff=1
+t =    314.977  запуск  Go1n       маркірування: FreeB=20 LenB=4 B1=2 B2=2
+t =    314.977  вихід   Go1n       маркірування: FreeB=21 LenB=4 B1=2 B2=2 BC1norm=1 ResOff=1
+t =    314.977  запуск  Tx1n       маркірування: FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    315.234  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    315.234  запуск  ToA        маркірування: Gen=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    315.234  вихід   ToA        маркірування: Gen=1 QA=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    315.234  запуск  Arrive     маркірування: QA=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    316.476  вихід   Tx2n       маркірування: QA=1 FreeB=21 LenB=4 B1=2 B2=2 BC2free=1 ResOff=1
+t =    316.476  запуск  Go2n       маркірування: QA=1 FreeB=21 LenB=3 B1=2 B2=1
+t =    316.476  вихід   Go2n       маркірування: QA=1 FreeB=22 LenB=3 B1=2 B2=1 BC2norm=1 ResOff=1
+t =    316.476  запуск  Tx2n       маркірування: QA=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    319.493  вихід   Send2      маркірування: QA=1 AB2free=1 ArrB2=1 FreeB=22 LenB=3 B1=2 B2=1 ResOff=1
+t =    319.493  запуск  ToB2       маркірування: QA=1 AB2free=1 FreeB=21 LenB=3 B1=2 B2=1 ResOff=1
+t =    319.493  вихід   ToB2       маркірування: QA=1 AB2free=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    319.493  запуск  Send2      маркірування: FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    323.034  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    323.034  запуск  ToA        маркірування: Gen=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    323.034  вихід   ToA        маркірування: Gen=1 QA=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    323.034  запуск  Arrive     маркірування: QA=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    325.082  вихід   Send1      маркірування: QA=1 AB1free=1 ArrB1=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    325.082  запуск  ToB1       маркірування: QA=1 AB1free=1 FreeB=20 LenB=4 B1=2 B2=2 ResOff=1
+t =    325.082  вихід   ToB1       маркірування: QA=1 AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    325.082  запуск  Send1      маркірування: FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    331.572  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    331.572  запуск  Arrive     маркірування: Inp=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    331.572  запуск  ToA        маркірування: FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    331.572  вихід   ToA        маркірування: QA=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    337.421  вихід   Tx1n       маркірування: QA=1 FreeB=20 LenB=5 B1=3 B2=2 BC1free=1 ResOff=1
+t =    337.421  запуск  Go1n       маркірування: QA=1 FreeB=20 LenB=4 B1=2 B2=2
+t =    337.421  вихід   Go1n       маркірування: QA=1 FreeB=21 LenB=4 B1=2 B2=2 BC1norm=1 ResOff=1
+t =    337.421  запуск  Tx1n       маркірування: QA=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    340.533  вихід   Send2      маркірування: QA=1 AB2free=1 ArrB2=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    340.533  запуск  ToB2       маркірування: QA=1 AB2free=1 FreeB=20 LenB=4 B1=2 B2=2 ResOff=1
+t =    340.533  вихід   ToB2       маркірування: QA=1 AB2free=1 FreeB=20 LenB=5 B1=2 B2=3 ResOff=1
+t =    340.533  запуск  Send2      маркірування: FreeB=20 LenB=5 B1=2 B2=3 ResOff=1
+t =    341.476  вихід   Tx2n       маркірування: FreeB=20 LenB=5 B1=2 B2=3 BC2free=1 ResOff=1
+t =    341.476  запуск  Go2n       маркірування: FreeB=20 LenB=4 B1=2 B2=2
+t =    341.476  вихід   Go2n       маркірування: FreeB=21 LenB=4 B1=2 B2=2 BC2norm=1 ResOff=1
+t =    341.476  запуск  Tx2n       маркірування: FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    345.082  вихід   Send1      маркірування: AB1free=1 ArrB1=1 FreeB=21 LenB=4 B1=2 B2=2 ResOff=1
+t =    345.082  запуск  ToB1       маркірування: AB1free=1 FreeB=20 LenB=4 B1=2 B2=2 ResOff=1
+t =    345.082  вихід   ToB1       маркірування: AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    345.337  вихід   Arrive     маркірування: Gen=1 Inp=1 AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    345.337  запуск  Arrive     маркірування: Inp=1 AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    345.337  запуск  ToA        маркірування: AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    345.337  вихід   ToA        маркірування: QA=1 AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    345.337  запуск  Send1      маркірування: FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    353.049  вихід   Arrive     маркірування: Gen=1 Inp=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    353.049  запуск  ToA        маркірування: Gen=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    353.049  вихід   ToA        маркірування: Gen=1 QA=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    353.049  запуск  Arrive     маркірування: QA=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    359.766  вихід   Send2      маркірування: QA=1 AB2free=1 ArrB2=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    359.766  запуск  ToB2       маркірування: QA=1 AB2free=1 FreeB=19 LenB=5 B1=3 B2=2 ResOff=1
+t =    359.766  вихід   ToB2       маркірування: QA=1 AB2free=1 FreeB=19 LenB=6 B1=3 B2=3 ResOff=1
+t =    359.766  запуск  Send2      маркірування: FreeB=19 LenB=6 B1=3 B2=3 ResOff=1
+t =    363.886  вихід   Tx1n       маркірування: FreeB=19 LenB=6 B1=3 B2=3 BC1free=1 ResOff=1
+t =    363.886  запуск  Go1n       маркірування: FreeB=19 LenB=5 B1=2 B2=3
+t =    363.886  вихід   Go1n       маркірування: FreeB=20 LenB=5 B1=2 B2=3 BC1norm=1 ResOff=1
+t =    363.886  запуск  Tx1n       маркірування: FreeB=20 LenB=5 B1=2 B2=3 ResOff=1
+t =    365.337  вихід   Send1      маркірування: AB1free=1 ArrB1=1 FreeB=20 LenB=5 B1=2 B2=3 ResOff=1
+t =    365.337  запуск  ToB1       маркірування: AB1free=1 FreeB=19 LenB=5 B1=2 B2=3 ResOff=1
+t =    365.337  вихід   ToB1       маркірування: AB1free=1 FreeB=19 LenB=6 B1=3 B2=3 ResOff=1
+t =    366.476  вихід   Tx2n       маркірування: AB1free=1 FreeB=19 LenB=6 B1=3 B2=3 BC2free=1 ResOff=1
+t =    366.476  запуск  Go2n       маркірування: AB1free=1 FreeB=19 LenB=5 B1=3 B2=2
+t =    366.476  вихід   Go2n       маркірування: AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 BC2norm=1 ResOff=1
+t =    366.476  запуск  Tx2n       маркірування: AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    366.917  вихід   Arrive     маркірування: Gen=1 Inp=1 AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    366.917  запуск  ToA        маркірування: Gen=1 AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    366.917  вихід   ToA        маркірування: Gen=1 QA=1 AB1free=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    366.917  запуск  Send1      маркірування: Gen=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    366.917  запуск  Arrive     маркірування: FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    375.203  вихід   Send2      маркірування: AB2free=1 ArrB2=1 FreeB=20 LenB=5 B1=3 B2=2 ResOff=1
+t =    375.203  запуск  ToB2       маркірування: AB2free=1 FreeB=19 LenB=5 B1=3 B2=2 ResOff=1
+t =    375.203  вихід   ToB2       маркірування: AB2free=1 FreeB=19 LenB=6 B1=3 B2=3 ResOff=1
+t =    380.936  вихід   Arrive     маркірування: Gen=1 Inp=1 AB2free=1 FreeB=19 LenB=6 B1=3 B2=3 ResOff=1
+t =    380.936  запуск  Arrive     маркірування: Inp=1 AB2free=1 FreeB=19 LenB=6 B1=3 B2=3 ResOff=1
+t =    380.936  запуск  ToA        маркірування: AB2free=1 FreeB=19 LenB=6 B1=3 B2=3 ResOff=1
+t =    380.936  вихід   ToA        маркірування: QA=1 AB2free=1 FreeB=19 LenB=6 B1=3 B2=3 ResOff=1
+t =    380.936  запуск  Send2      маркірування: FreeB=19 LenB=6 B1=3 B2=3 ResOff=1
+t =    386.917  вихід   Send1      маркірування: AB1free=1 ArrB1=1 FreeB=19 LenB=6 B1=3 B2=3 ResOff=1
+t =    386.917  запуск  ToB1       маркірування: AB1free=1 FreeB=18 LenB=6 B1=3 B2=3 ResOff=1
+t =    386.917  вихід   ToB1       маркірування: AB1free=1 FreeB=18 LenB=7 B1=4 B2=3 ResOff=1
+t =    388.633  вихід   Tx1n       маркірування: AB1free=1 FreeB=18 LenB=7 B1=4 B2=3 BC1free=1 ResOff=1
+t =    388.633  запуск  Go1n       маркірування: AB1free=1 FreeB=18 LenB=6 B1=3 B2=3
+t =    388.633  вихід   Go1n       маркірування: AB1free=1 FreeB=19 LenB=6 B1=3 B2=3 BC1norm=1 ResOff=1
+t =    388.633  запуск  Tx1n       маркірування: AB1free=1 FreeB=19 LenB=6 B1=3 B2=3 ResOff=1
+-- кінець фрагмента: час моделювання 600 мс
