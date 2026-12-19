@@ -70,7 +70,7 @@ public class Verify {
         rows.add(new Row("5  t_AB1 = t_AB2 = 25 мс", p -> { p.ab1 = 25; p.ab2Mean = 25; },
             "P_A ↑, X ↓ (≈ 80 1/с)",
             (v, b) -> v[P_A] > b[P_A] && v[X] < b[X]));
-        rows.add(new Row("6  t_BC1 = unif(30; 3), t_BC2 = 30 мс", p -> { p.bc1Mean = 30; p.bc2 = 30; },
+        rows.add(new Row("6  t_BC1=unif(30;3), t_BC2=30 мс", p -> { p.bc1Mean = 30; p.bc2 = 30; },
             "P_рез ↑",
             (v, b) -> v[P_RES] > b[P_RES]));
         rows.add(new Row("7  t_BC1 = t_BC2 = 15 мс", p -> { p.bc1Mean = 15; p.bc1Half = 0; p.bc2 = 15; },
@@ -91,23 +91,25 @@ public class Verify {
             (v, b) -> v[P_OVF] > 0));
         rows.add(new Row("13 N_A = 5", p -> p.capA = 5,
             "P_A ↑", (v, b) -> v[P_A] > b[P_A]));
-        rows.add(new Row("14 відключення резерву при L_B < H", p -> p.offLevel = p.threshold - 1,
+        rows.add(new Row("14 відключення при L_B < H", p -> p.offLevel = p.threshold - 1,
             "P_рез ↓, L_B ↑ (тримається біля H)",
             (v, b) -> v[P_RES] < b[P_RES] && v[L_MEAN] > b[L_MEAN]));
 
-        System.out.printf("Верифікація варіюванням вхідних змінних: %d прогонів на рядок, перехідний період %.0f мс,"
-            + " час спостереження %.0f мс; незмінні змінні — базові (табл. 1.1)%n", RUNS, WARM, LEN);
-        System.out.printf("%-38s | %7s | %7s | %6s | %8s | %8s | %7s | %7s | %-44s | %s%n",
-            "Зміна вхідної змінної", "P_рез", "M(L_B)", "L_Bmax", "W_B, мс", "P_пер", "P_A", "X, 1/с", "Очікується", "Висновок");
+        System.out.printf("Верифікація варіюванням вхідних змінних: %d прогонів на рядок,%n"
+            + "перехідний період %.0f мс, час спостереження %.0f мс; решта змінних — базові%n%n", RUNS, WARM, LEN);
+        System.out.printf("%-32s %7s %7s %6s %7s %8s %7s %6s%n",
+            "Зміна вхідної змінної", "P_рез", "M(L_B)", "L_Bmax", "W_B,мс", "P_пер", "P_A", "X,1/с");
         double[] base = null;
         for (Row r : rows) {
             Params p = new Params();
             r.set().accept(p);
             double[] v = run(p);
             if (base == null) base = v;
-            System.out.printf("%-38s | %7.4f | %7.3f | %6.0f | %8.2f | %8.5f | %7.4f | %7.2f | %-44s | %s%n",
-                r.change(), v[P_RES], v[L_MEAN], v[L_MAX], v[W], v[P_OVF], v[P_A], v[X], r.expected(),
-                r == rows.get(0) ? "—" : r.check().ok(v, base) ? "відповідає" : "НЕ ВІДПОВІДАЄ");
+            System.out.printf("%-32s %7.4f %7.3f %6.0f %7.2f %8.5f %7.4f %6.2f%n",
+                r.change(), v[P_RES], v[L_MEAN], v[L_MAX], v[W], v[P_OVF], v[P_A], v[X]);
+            if (r != rows.get(0))
+                System.out.printf("   очікується: %s — %s%n", r.expected(),
+                    r.check().ok(v, base) ? "відповідає" : "НЕ ВІДПОВІДАЄ");
         }
     }
 
