@@ -1,0 +1,46 @@
+Позицій: 22, переходів: 19
+
+ПЕРЕХОДИ
+  Arrive     забирає з [Gen]; додає в [Gen, Inp]
+  ToA        забирає з [Inp]; додає в [QA]
+  DropA      забирає з [Inp]; додає в [LostA]; умова [QA ≥ 20]
+  Send1      забирає з [QA, AB1free]; додає в [AB1free, ArrB1]
+  Send2      забирає з [QA, AB2free]; додає в [AB2free, ArrB2]
+  ToB1       забирає з [ArrB1, FreeB]; додає в [B1, LenB]
+  DropB1     забирає з [ArrB1]; додає в [LostB]
+  ToB2       забирає з [ArrB2, FreeB]; додає в [B2, LenB]
+  DropB2     забирає з [ArrB2]; додає в [LostB]
+  Go1n       забирає з [B1, LenB, BC1free]; додає в [BC1norm, FreeB]; умова [ResOff ≥ 1]
+  Go1r       забирає з [B1, LenB, BC1free]; додає в [BC1res, FreeB]; умова [ResOn ≥ 1]
+  Go2n       забирає з [B2, LenB, BC2free]; додає в [BC2norm, FreeB]; умова [ResOff ≥ 1]
+  Go2r       забирає з [B2, LenB, BC2free]; додає в [BC2res, FreeB]; умова [ResOn ≥ 1]
+  Tx1n       забирає з [BC1norm]; додає в [BC1free, Done]
+  Tx1r       забирає з [BC1res]; додає в [BC1free, Done]
+  Tx2n       забирає з [BC2norm]; додає в [BC2free, Done]
+  Tx2r       забирає з [BC2res]; додає в [BC2free, Done]
+  Connect    забирає з [ResOff]; додає в [ResOn]; умова [LenB ≥ 20]
+  Disconnect забирає з [ResOn]; додає в [ResOff]; умова [FreeB ≥ 25]
+
+ПОЗИЦІЇ (початкове маркірування: хто використовує)
+  Gen       1: Arrive забирає, Arrive додає
+  Inp       0: Arrive додає, ToA забирає, DropA забирає
+  QA        0: ToA додає, DropA перевіряє ≥ 20, Send1 забирає, Send2 забирає
+  AB1free   1: Send1 забирає, Send1 додає
+  AB2free   1: Send2 забирає, Send2 додає
+  ArrB1     0: Send1 додає, ToB1 забирає, DropB1 забирає
+  ArrB2     0: Send2 додає, ToB2 забирає, DropB2 забирає
+  FreeB    25: ToB1 забирає, ToB2 забирає, Go1n додає, Go1r додає, Go2n додає, Go2r додає, Disconnect перевіряє ≥ 25
+  LenB      0: ToB1 додає, ToB2 додає, Go1n забирає, Go1r забирає, Go2n забирає, Go2r забирає, Connect перевіряє ≥ 20
+  B1        0: ToB1 додає, Go1n забирає, Go1r забирає
+  B2        0: ToB2 додає, Go2n забирає, Go2r забирає
+  BC1free   1: Go1n забирає, Go1r забирає, Tx1n додає, Tx1r додає
+  BC2free   1: Go2n забирає, Go2r забирає, Tx2n додає, Tx2r додає
+  BC1norm   0: Go1n додає, Tx1n забирає
+  BC1res    0: Go1r додає, Tx1r забирає
+  BC2norm   0: Go2n додає, Tx2n забирає
+  BC2res    0: Go2r додає, Tx2r забирає
+  ResOn     0: Go1r перевіряє ≥ 1, Go2r перевіряє ≥ 1, Connect додає, Disconnect забирає
+  ResOff    1: Go1n перевіряє ≥ 1, Go2n перевіряє ≥ 1, Connect забирає, Disconnect додає
+  LostA     0: DropA додає
+  LostB     0: DropB1 додає, DropB2 додає
+  Done      0: Tx1n додає, Tx1r додає, Tx2n додає, Tx2r додає
